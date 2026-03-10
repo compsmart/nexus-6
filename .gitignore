@@ -1,0 +1,21 @@
+# Checkpoints (large binary files)
+checkpoints/*.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Benchmark runs (large result files)
+benchmarks/runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
